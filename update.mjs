@@ -45,8 +45,7 @@ function table(jobs) {
   const rows = [...jobs]
     .sort((a, b) => b.postedAt.localeCompare(a.postedAt) || a.slug.localeCompare(b.slug))
     .map((j) => {
-      const marks = `${j.usPersonsOnly ? ' 🇺🇸' : ''}${j.clearance ? ' 🔒' : ''}${j.visa === 'no-sponsorship' ? ' 🛂' : ''}`;
-      return `| **${cell(j.company)}** | [${cell(j.title)}](${link(`/jobs/${j.slug}`)})${marks} | ${cell(j.location)} | ${day(j.postedAt)} |`;
+      return `| **${cell(j.company)}** | [${cell(j.title)}](${link(`/jobs/${j.slug}`)}) | ${cell(j.location)} | ${day(j.postedAt)} |`;
     });
   return ['| Company | Role | Location | Posted |', '| --- | --- | --- | --- |', ...rows].join('\n');
 }
@@ -76,8 +75,6 @@ Updated daily with jobs from the companies' own careers pages. Last change: ${da
 
 ${sections.map(([name, list]) => `- [${name}](#${anchor(name)}) (${list.length})`).join('\n')}
 ${newGrad.length ? `- [${heading}](#${anchor(heading)}) (${newGrad.length})\n` : ''}
-**Marks:** 🇺🇸 the posting asks for a US person (citizen or permanent resident, for example) · 🔒 it mentions a security clearance · 🛂 it says no visa sponsorship. We detect these from the text automatically, so check the posting. No mark means we found nothing, not that there is no rule.
-
 ${sections.map(([name, list]) => `## ${name}\n\n${table(list)}`).join('\n\n')}
 ${newGrad.length ? `\n## ${heading}\n\n${table(newGrad)}\n` : ''}
 ## About this list

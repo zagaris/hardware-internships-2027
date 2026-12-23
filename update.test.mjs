@@ -5,7 +5,7 @@ import { buildReadme, cell, isPast } from './update.mjs';
 const december = new Date('2026-12-23T12:00:00Z');
 const job = (n, extra = {}) => ({
   slug: `job-${n}`, title: `Intern ${n}`, company: 'Acme', location: 'Austin, USA', role: 'FPGA', seniority: 'Intern',
-  postedAt: '2026-12-01T00:00:00Z', visa: null, clearance: false, usPersonsOnly: false, ...extra
+  postedAt: '2026-12-01T00:00:00Z', ...extra
 });
 const many = Array.from({ length: 40 }, (_, i) => job(i));
 
@@ -24,9 +24,8 @@ test('keeps the old list when the source looks broken', () => {
   assert.throws(() => buildReadme([job(1)], december), /Only 1 internships/);
 });
 
-test('puts every job in once, with its marks', () => {
-  const md = buildReadme([...many, job('x', { role: 'Something new' }), job('g', { seniority: 'Junior', usPersonsOnly: true }), job('s', { seniority: 'Senior' })], december);
+test('puts every job in once', () => {
+  const md = buildReadme([...many, job('x', { role: 'Something new' }), job('g', { seniority: 'Junior' }), job('s', { seniority: 'Senior' })], december);
   assert.equal(md.match(/\/jobs\//g).length, 42);
   assert.match(md, /## Other hardware/);
-  assert.match(md, /job-g\?[^)]*\) 🇺🇸/);
 });
