@@ -1,19 +1,19 @@
 # Hardware engineering internships and new grad jobs, 2027
 
-**221 internships** and **49 new grad and entry-level jobs** at 80 companies. Only hardware: mechanical, electrical, embedded, FPGA, chip design, RF, photonics and test.
+**219 internships** and **49 new grad and entry-level jobs** at 80 companies. Only hardware: mechanical, electrical, embedded, FPGA, chip design, RF, photonics and test.
 
-Updated daily with jobs from the companies' own careers pages. Last change: December 23, 2026.
+Updated daily with jobs from the companies' own careers pages. Last change: December 24, 2026.
 
 ⭐ Star this repository to find it again. To hear about new roles, [get one email a week](https://openhardwarejobs.com/alerts?utm_source=github&utm_medium=list&utm_campaign=internships), no account needed.
 
 ## Contents
 
 - [Mechanical](#mechanical) (54)
-- [Electrical, PCB and power](#electrical-pcb-and-power) (60)
-- [Embedded and firmware](#embedded-and-firmware) (19)
+- [Electrical, PCB and power](#electrical-pcb-and-power) (59)
+- [Embedded and firmware](#embedded-and-firmware) (18)
 - [FPGA](#fpga) (7)
-- [Chip design and verification](#chip-design-and-verification) (38)
-- [RF and photonics](#rf-and-photonics) (12)
+- [Chip design and verification](#chip-design-and-verification) (37)
+- [RF and photonics](#rf-and-photonics) (13)
 - [Test, integration and systems](#test-integration-and-systems) (31)
 - [New grad and entry level](#new-grad-and-entry-level) (49)
 
@@ -72,7 +72,7 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 | **Astranis** | [Mechanical Engineer Intern (Spring 2027)](https://openhardwarejobs.com/jobs/astranis-mechanical-engineer-intern-spring-2027-0f3f4e?utm_source=github&utm_medium=list&utm_campaign=internships) | San Francisco, USA | Aug 15 |
 | **Hermeus** | [Propulsion Engineering Intern - Fall 2027](https://openhardwarejobs.com/jobs/hermeus-propulsion-engineering-intern-fall-2027-db2e0f?utm_source=github&utm_medium=list&utm_campaign=internships) | Los Angeles, USA | Jul 23 |
 | **Rendezvous Robotics** | [Mechanical Engineering Intern (Spring 2027)](https://openhardwarejobs.com/jobs/rendezvous-robotics-mechanical-engineering-intern-spring-2027-105190?utm_source=github&utm_medium=list&utm_campaign=internships) | Golden, USA | Jul 22 |
-| **Heron Power** | [Intern, Mechanical Engineer (Spring/Summer 2027)](https://openhardwarejobs.com/jobs/heron-power-intern-mechanical-engineer-spring-summer-2027-049885?utm_source=github&utm_medium=list&utm_campaign=internships) | Scotts Valley, USA | Jun 1 |
+| **Heron Power** | [Intern, Mechanical Engineer (Summer 2027)](https://openhardwarejobs.com/jobs/heron-power-intern-mechanical-engineer-summer-2027-049885?utm_source=github&utm_medium=list&utm_campaign=internships) | Scotts Valley, USA | Jun 1 |
 | **Etched** | [Mechanical / Thermal Intern](https://openhardwarejobs.com/jobs/etched-mechanical-thermal-intern-67999f?utm_source=github&utm_medium=list&utm_campaign=internships) | San Jose, USA | Feb 7 |
 | **Peak Energy** | [Mechanical Design Intern (Winter 2026 - 2027)](https://openhardwarejobs.com/jobs/peak-energy-mechanical-design-intern-winter-2026-2027-adc747?utm_source=github&utm_medium=list&utm_campaign=internships) | Burlingame, USA | Feb 3 |
 
@@ -115,7 +115,6 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 | **Peak Energy** | [Electrical Design Engineer Intern (Spring 2027)](https://openhardwarejobs.com/jobs/peak-energy-electrical-design-engineer-intern-spring-2027-64c9bc?utm_source=github&utm_medium=list&utm_campaign=internships) | Burlingame, USA | Oct 27 |
 | **Skydio** | [Electrical Engineer Intern](https://openhardwarejobs.com/jobs/skydio-electrical-engineer-intern-e3d822?utm_source=github&utm_medium=list&utm_campaign=internships) | San Mateo, USA | Oct 20 |
 | **Matic** | [Electrical Design Engineer Intern](https://openhardwarejobs.com/jobs/matic-electrical-design-engineer-intern-675a3c?utm_source=github&utm_medium=list&utm_campaign=internships) | Menlo Park, USA | Oct 20 |
-| **Heron Power** | [Intern, Power Electronics Controls Engineer (Spring /Summer 2027)](https://openhardwarejobs.com/jobs/heron-power-intern-power-electronics-controls-engineer-spring-summer-2027-1dd5ef?utm_source=github&utm_medium=list&utm_campaign=internships) | Scotts Valley, USA | Oct 7 |
 | **Muon Space** | [Electrical Engineering Intern (Summer 2027)](https://openhardwarejobs.com/jobs/muon-space-electrical-engineering-intern-summer-2027-950a08?utm_source=github&utm_medium=list&utm_campaign=internships) | San Jose, USA | Oct 2 |
 | **Varda Space** | [Avionics Engineering Internship - Summer 2027](https://openhardwarejobs.com/jobs/varda-avionics-engineering-internship-summer-2027-723b3f?utm_source=github&utm_medium=list&utm_campaign=internships) | El Segundo, USA | Oct 1 |
 | **Xcimer Energy** | [Summer 2027 Internship - Electrical Engineering](https://openhardwarejobs.com/jobs/xcimer-summer-2027-internship-electrical-engineering-488e6c?utm_source=github&utm_medium=list&utm_campaign=internships) | Denver, USA | Sep 30 |
@@ -138,7 +137,7 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 | **General Matter** | [Summer 2027 Internship - Electrical Engineering (Buildings)](https://openhardwarejobs.com/jobs/general-matter-summer-2027-internship-electrical-engineering-buildings-ddc0e1?utm_source=github&utm_medium=list&utm_campaign=internships) | Los Angeles, USA | Aug 21 |
 | **Kairos Power** | [Electrical Engineering Internship - Summer 2027](https://openhardwarejobs.com/jobs/kairos-power-electrical-engineering-internship-summer-2027-58334a?utm_source=github&utm_medium=list&utm_campaign=internships) | Alameda, USA | Jul 23 |
 | **Amperesand** | [Power Electronics Control Intern](https://openhardwarejobs.com/jobs/amperesand-power-electronics-control-intern-5ff95f?utm_source=github&utm_medium=list&utm_campaign=internships) | Singapore | May 15 |
-| **Heron Power** | [Intern, Power Electronics Engineer, Power Magnetics, Spring 2027](https://openhardwarejobs.com/jobs/heron-power-intern-power-electronics-engineer-power-magnetics-spring-2027-9826ee?utm_source=github&utm_medium=list&utm_campaign=internships) | Scotts Valley, USA | Feb 24 |
+| **Heron Power** | [Intern, Power Electronics Engineer, Power Magnetics, Summer 2027](https://openhardwarejobs.com/jobs/heron-power-intern-power-electronics-engineer-power-magnetics-summer-2027-9826ee?utm_source=github&utm_medium=list&utm_campaign=internships) | Scotts Valley, USA | Feb 24 |
 | **Etched** | [Electrical Platform Intern](https://openhardwarejobs.com/jobs/etched-electrical-platform-intern-4e9a41?utm_source=github&utm_medium=list&utm_campaign=internships) | San Jose, USA | Feb 7 |
 
 ## Embedded and firmware
@@ -156,7 +155,6 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 | **Regent** | [Embedded Software Engineering Intern (Summer)](https://openhardwarejobs.com/jobs/regent-embedded-software-engineering-intern-summer-9516f1?utm_source=github&utm_medium=list&utm_campaign=internships) | North Kingstown, USA | Nov 10 |
 | **Astranis** | [Embedded Software Developer, Network/Payload Intern (Winter 2027)](https://openhardwarejobs.com/jobs/astranis-embedded-software-developer-network-payload-intern-winter-2027-cd54cb?utm_source=github&utm_medium=list&utm_campaign=internships) | San Francisco, USA | Nov 6 |
 | **Apex** | [Software Engineering Internship, Embedded Systems (Spring or Summer 2027)](https://openhardwarejobs.com/jobs/apex-space-software-engineering-internship-embedded-systems-spring-or-summer-2027-b67615?utm_source=github&utm_medium=list&utm_campaign=internships) | Los Angeles, USA | Nov 5 |
-| **Heron Power** | [Intern, Firmware Engineering](https://openhardwarejobs.com/jobs/heron-power-intern-firmware-engineering-91387e?utm_source=github&utm_medium=list&utm_campaign=internships) | Scotts Valley, USA | Oct 19 |
 | **Inversion Space** | [Avionics Embedded Software Engineer - Summer Internship 2027](https://openhardwarejobs.com/jobs/inversion-space-avionics-embedded-software-engineer-summer-internship-2027-5ea334?utm_source=github&utm_medium=list&utm_campaign=internships) | Playa Vista, USA | Oct 15 |
 | **Zipline** | [Firmware Engineer Intern (Summer 2027)](https://openhardwarejobs.com/jobs/zipline-firmware-engineer-intern-summer-2027-d34bb3?utm_source=github&utm_medium=list&utm_campaign=internships) | South San Francisco, USA | Oct 9 |
 | **Reflect Orbital** | [Embedded Firmware Engineering Intern](https://openhardwarejobs.com/jobs/reflect-orbital-embedded-firmware-engineering-intern-09932c?utm_source=github&utm_medium=list&utm_campaign=internships) | Hawthorne, USA | Sep 2 |
@@ -207,7 +205,6 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 | **Texas Instruments** | [Analog Design Eng Intern - High-Speed/RF](https://openhardwarejobs.com/jobs/texas-instruments-analog-design-eng-intern-high-speed-rf-09283f?utm_source=github&utm_medium=list&utm_campaign=internships) | Santa Clara, USA | Nov 13 |
 | **Lightmatter** | [Physical Design, Intern (Summer 2027)](https://openhardwarejobs.com/jobs/lightmatter-physical-design-intern-summer-2027-658c22?utm_source=github&utm_medium=list&utm_campaign=internships) | Boston, USA | Nov 13 |
 | **Texas Instruments** | [Design Verification Engineering Intern](https://openhardwarejobs.com/jobs/texas-instruments-design-verification-engineering-intern-220701?utm_source=github&utm_medium=list&utm_campaign=internships) | Oulu, Finland | Nov 13 |
-| **Texas Instruments** | [Analog IC Design Engineering Intern](https://openhardwarejobs.com/jobs/texas-instruments-analog-ic-design-engineering-intern-86942f?utm_source=github&utm_medium=list&utm_campaign=internships) | Oulu, Finland | Nov 13 |
 | **Analog Devices** | [Analog Design Engineering Intern](https://openhardwarejobs.com/jobs/analog-devices-analog-design-engineering-intern-e92926?utm_source=github&utm_medium=list&utm_campaign=internships) | Catania, Italy | Nov 13 |
 | **Lightmatter** | [Analog Engineering Intern - Summer 2027](https://openhardwarejobs.com/jobs/lightmatter-analog-engineering-intern-summer-2027-c57fb7?utm_source=github&utm_medium=list&utm_campaign=internships) | Boston, USA | Nov 11 |
 | **Upscale AI** | [Advanced SerDes &amp; Analog/Mixed-Signal IC Design Intern – Summer 2027](https://openhardwarejobs.com/jobs/upscale-ai-advanced-serdes-analog-mixed-signal-ic-design-intern-summer-2027-d1d92f?utm_source=github&utm_medium=list&utm_campaign=internships) | Santa Clara, USA | Oct 23 |
@@ -228,6 +225,7 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 | **Marvell** | [Silicon Photonics &amp; Validation Intern](https://openhardwarejobs.com/jobs/marvell-silicon-photonics-validation-intern-844cf2?utm_source=github&utm_medium=list&utm_campaign=internships) | Ottawa, Canada | Dec 18 |
 | **Skydio** | [Camera Systems Engineering Intern - Summer 2027](https://openhardwarejobs.com/jobs/skydio-camera-systems-engineering-intern-summer-2027-d4b2cf?utm_source=github&utm_medium=list&utm_campaign=internships) | San Mateo, USA | Dec 15 |
 | **Lightmatter** | [Laser Development Intern – Summer 2027](https://openhardwarejobs.com/jobs/lightmatter-laser-development-intern-summer-2027-7f212c?utm_source=github&utm_medium=list&utm_campaign=internships) | Mountain View, USA | Dec 9 |
+| **Analog Devices** | [RF &amp; Embedded Software Intern](https://openhardwarejobs.com/jobs/analog-devices-rf-embedded-software-intern-aee527?utm_source=github&utm_medium=list&utm_campaign=internships) | Munich, Germany | Nov 30 |
 | **Commonwealth Fusion Systems** | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://openhardwarejobs.com/jobs/commonwealth-fusion-intern-electrical-engineer-rf-heating-systems-spring-2027-efb8e4?utm_source=github&utm_medium=list&utm_campaign=internships) | Devens, USA | Nov 20 |
 | **Lightmatter** | [Optical Packaging Integration Internship – Summer 2027](https://openhardwarejobs.com/jobs/lightmatter-optical-packaging-integration-internship-summer-2027-b0f354?utm_source=github&utm_medium=list&utm_campaign=internships) | Mountain View, USA | Nov 16 |
 | **Regent** | [Radar Signal Processing Intern (Summer)](https://openhardwarejobs.com/jobs/regent-radar-signal-processing-intern-summer-c5312e?utm_source=github&utm_medium=list&utm_campaign=internships) | North Kingstown, USA | Nov 11 |
@@ -269,7 +267,7 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 | **Formlabs** | [Hardware Reliability Intern (Summer 2027)](https://openhardwarejobs.com/jobs/formlabs-hardware-reliability-intern-summer-2027-7fcc5b?utm_source=github&utm_medium=list&utm_campaign=internships) | Somerville, USA | Sep 8 |
 | **Zipline** | [Controls Engineer Intern (Summer 2027)](https://openhardwarejobs.com/jobs/zipline-controls-engineer-intern-summer-2027-f31fad?utm_source=github&utm_medium=list&utm_campaign=internships) | South San Francisco, USA | Aug 19 |
 | **Varda Space** | [Vehicle Integration &amp; Test Internship - Spring 2027](https://openhardwarejobs.com/jobs/varda-vehicle-integration-test-internship-spring-2027-714cfb?utm_source=github&utm_medium=list&utm_campaign=internships) | El Segundo, USA | Aug 7 |
-| **Heron Power** | [Intern, Automation Controls Engineer (Summer/Fall 2027)](https://openhardwarejobs.com/jobs/heron-power-intern-automation-controls-engineer-summer-fall-2027-3ac1be?utm_source=github&utm_medium=list&utm_campaign=internships) | Scotts Valley, USA | Jul 31 |
+| **Heron Power** | [Intern, Automation Controls Engineer (Fall 2027)](https://openhardwarejobs.com/jobs/heron-power-intern-automation-controls-engineer-fall-2027-3ac1be?utm_source=github&utm_medium=list&utm_campaign=internships) | Scotts Valley, USA | Jul 31 |
 | **Peak Energy** | [Systems Integration and Test Engineer Intern (Winter/Spring - Jan 2027 Start)](https://openhardwarejobs.com/jobs/peak-energy-systems-integration-and-test-engineer-intern-winter-spring-jan-2027-st-4569e1?utm_source=github&utm_medium=list&utm_campaign=internships) | Burlingame, USA | Jul 13 |
 | **Sereact** | [Internship Hardware (m/f/d)](https://openhardwarejobs.com/jobs/sereact-internship-hardware-m-f-d-8e7e5d?utm_source=github&utm_medium=list&utm_campaign=internships) | Stuttgart, Germany | Feb 5 |
 
