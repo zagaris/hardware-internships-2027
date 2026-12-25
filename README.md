@@ -1,8 +1,8 @@
 # Hardware engineering internships and new grad jobs, 2027
 
-**219 internships** and **49 new grad and entry-level jobs** at 80 companies. Only hardware: mechanical, electrical, embedded, FPGA, chip design, RF, photonics and test.
+**218 internships** and **49 new grad and entry-level jobs** at 80 companies. Only hardware: mechanical, electrical, embedded, FPGA, chip design, RF, photonics and test.
 
-Updated daily with jobs from the companies' own careers pages. Last change: December 24, 2026.
+Updated daily with jobs from the companies' own careers pages. Last change: December 25, 2026.
 
 ⭐ Star this repository to find it again. To hear about new roles, [get one email a week](https://openhardwarejobs.com/alerts?utm_source=github&utm_medium=list&utm_campaign=internships), no account needed.
 
@@ -12,7 +12,7 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 - [Electrical, PCB and power](#electrical-pcb-and-power) (59)
 - [Embedded and firmware](#embedded-and-firmware) (18)
 - [FPGA](#fpga) (7)
-- [Chip design and verification](#chip-design-and-verification) (37)
+- [Chip design and verification](#chip-design-and-verification) (36)
 - [RF and photonics](#rf-and-photonics) (13)
 - [Test, integration and systems](#test-integration-and-systems) (31)
 - [New grad and entry level](#new-grad-and-entry-level) (49)
@@ -204,7 +204,6 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 | **Texas Instruments** | [Analog Design Eng Intern - Power](https://openhardwarejobs.com/jobs/texas-instruments-analog-design-eng-intern-power-429e4b?utm_source=github&utm_medium=list&utm_campaign=internships) | Dallas, USA | Nov 13 |
 | **Texas Instruments** | [Analog Design Eng Intern - High-Speed/RF](https://openhardwarejobs.com/jobs/texas-instruments-analog-design-eng-intern-high-speed-rf-09283f?utm_source=github&utm_medium=list&utm_campaign=internships) | Santa Clara, USA | Nov 13 |
 | **Lightmatter** | [Physical Design, Intern (Summer 2027)](https://openhardwarejobs.com/jobs/lightmatter-physical-design-intern-summer-2027-658c22?utm_source=github&utm_medium=list&utm_campaign=internships) | Boston, USA | Nov 13 |
-| **Texas Instruments** | [Design Verification Engineering Intern](https://openhardwarejobs.com/jobs/texas-instruments-design-verification-engineering-intern-220701?utm_source=github&utm_medium=list&utm_campaign=internships) | Oulu, Finland | Nov 13 |
 | **Analog Devices** | [Analog Design Engineering Intern](https://openhardwarejobs.com/jobs/analog-devices-analog-design-engineering-intern-e92926?utm_source=github&utm_medium=list&utm_campaign=internships) | Catania, Italy | Nov 13 |
 | **Lightmatter** | [Analog Engineering Intern - Summer 2027](https://openhardwarejobs.com/jobs/lightmatter-analog-engineering-intern-summer-2027-c57fb7?utm_source=github&utm_medium=list&utm_campaign=internships) | Boston, USA | Nov 11 |
 | **Upscale AI** | [Advanced SerDes &amp; Analog/Mixed-Signal IC Design Intern – Summer 2027](https://openhardwarejobs.com/jobs/upscale-ai-advanced-serdes-analog-mixed-signal-ic-design-intern-summer-2027-d1d92f?utm_source=github&utm_medium=list&utm_campaign=internships) | Santa Clara, USA | Oct 23 |
