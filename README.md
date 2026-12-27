@@ -2,7 +2,7 @@
 
 **218 internships** and **49 new grad and entry-level jobs** at 80 companies. Only hardware: mechanical, electrical, embedded, FPGA, chip design, RF, photonics and test.
 
-Updated daily with jobs from the companies' own careers pages. Last change: December 25, 2026.
+Updated daily with jobs from the companies' own careers pages. Last change: December 27, 2026.
 
 ⭐ Star this repository to find it again. To hear about new roles, [get one email a week](https://openhardwarejobs.com/alerts?utm_source=github&utm_medium=list&utm_campaign=internships), no account needed.
 
@@ -62,7 +62,7 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 | **Rendezvous Robotics** | [Mechanical Engineering Intern (Summer 2027)](https://openhardwarejobs.com/jobs/rendezvous-robotics-mechanical-engineering-intern-summer-2027-fcd239?utm_source=github&utm_medium=list&utm_campaign=internships) | Golden, USA | Sep 16 |
 | **Xcimer Energy** | [Summer 2027 Internship - Mechanical Engineering](https://openhardwarejobs.com/jobs/xcimer-summer-2027-internship-mechanical-engineering-6024e2?utm_source=github&utm_medium=list&utm_campaign=internships) | Denver, USA | Sep 11 |
 | **Vast** | [Emerging Talent - Mechanical/Aerospace Engineering Internship](https://openhardwarejobs.com/jobs/vast-emerging-talent-mechanical-aerospace-engineering-internship-552e9e?utm_source=github&utm_medium=list&utm_campaign=internships) | Long Beach, USA | Sep 10 |
-| **Pyka** | [Mechanical Engineering Internship - Winter/Spring 2027](https://openhardwarejobs.com/jobs/pyka-mechanical-engineering-internship-winter-spring-2027-0720fc?utm_source=github&utm_medium=list&utm_campaign=internships) | Alameda HQ, USA | Sep 9 |
+| **Pyka** | [Mechanical Engineering Internship - Winter/Spring 2027](https://openhardwarejobs.com/jobs/pyka-mechanical-engineering-internship-winter-spring-2027-0720fc?utm_source=github&utm_medium=list&utm_campaign=internships) | Alameda, USA | Sep 9 |
 | **Saronic** | [Mechanical Engineer Intern (Summer 2027)](https://openhardwarejobs.com/jobs/saronic-mechanical-engineer-intern-summer-2027-743cdf?utm_source=github&utm_medium=list&utm_campaign=internships) | Austin, USA | Sep 9 |
 | **Gravitics** | [Mechanical Engineering Intern (2027)](https://openhardwarejobs.com/jobs/gravitics-mechanical-engineering-intern-2027-9ebb14?utm_source=github&utm_medium=list&utm_campaign=internships) | Greater Seattle Area, USA | Sep 4 |
 | **Hermeus** | [Structures/Mechanical Engineering Intern - Spring/Fall 2027](https://openhardwarejobs.com/jobs/hermeus-structures-mechanical-engineering-intern-spring-fall-2027-860820?utm_source=github&utm_medium=list&utm_campaign=internships) | Atlanta, USA | Sep 2 |
@@ -131,7 +131,7 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 | **Bedrock Robotics** | [2027 Internship Hardware Engineer](https://openhardwarejobs.com/jobs/bedrock-robotics-2027-internship-hardware-engineer-5b0651?utm_source=github&utm_medium=list&utm_campaign=internships) | San Francisco, USA | Sep 10 |
 | **Apex** | [Avionics Test Engineering Internship (Summer 2027)](https://openhardwarejobs.com/jobs/apex-space-avionics-test-engineering-internship-summer-2027-eeb2f7?utm_source=github&utm_medium=list&utm_campaign=internships) | Los Angeles, USA | Sep 9 |
 | **Saronic** | [Electrical Engineer Intern (Summer 2027)](https://openhardwarejobs.com/jobs/saronic-electrical-engineer-intern-summer-2027-40c814?utm_source=github&utm_medium=list&utm_campaign=internships) | Austin, USA | Sep 9 |
-| **ChargePoint** | [Power Systems Control Intern](https://openhardwarejobs.com/jobs/chargepoint-power-systems-control-intern-f9e1ba?utm_source=github&utm_medium=list&utm_campaign=internships) | US-CA-Campbell-254, USA | Sep 9 |
+| **ChargePoint** | [Power Systems Control Intern](https://openhardwarejobs.com/jobs/chargepoint-power-systems-control-intern-f9e1ba?utm_source=github&utm_medium=list&utm_campaign=internships) | Campbell, USA | Sep 9 |
 | **Hermeus** | [Avionics Electrical Engineering Intern - Summer 2027](https://openhardwarejobs.com/jobs/hermeus-avionics-electrical-engineering-intern-summer-2027-410684?utm_source=github&utm_medium=list&utm_campaign=internships) | Atlanta, USA | Sep 9 |
 | **Hudson River Trading** | [Hardware Engineer Internship - Summer 2027](https://openhardwarejobs.com/jobs/hudson-river-trading-hardware-engineer-internship-summer-2027-d3af4d?utm_source=github&utm_medium=list&utm_campaign=internships) | New York, USA | Aug 31 |
 | **General Matter** | [Summer 2027 Internship - Electrical Engineering (Buildings)](https://openhardwarejobs.com/jobs/general-matter-summer-2027-internship-electrical-engineering-buildings-ddc0e1?utm_source=github&utm_medium=list&utm_campaign=internships) | Los Angeles, USA | Aug 21 |
@@ -179,7 +179,7 @@ Updated daily with jobs from the companies' own careers pages. Last change: Dece
 
 | Company | Role | Location | Posted |
 | --- | --- | --- | --- |
-| **Analog Devices** | [Design Verification Engineering Intern](https://openhardwarejobs.com/jobs/analog-devices-design-verification-engineering-intern-6114f0?utm_source=github&utm_medium=list&utm_campaign=internships) | East Elliot, USA | Dec 22 |
+| **Analog Devices** | [Design Verification Engineering Intern](https://openhardwarejobs.com/jobs/analog-devices-design-verification-engineering-intern-6114f0?utm_source=github&utm_medium=list&utm_campaign=internships) | Chandler, USA | Dec 22 |
 | **Marvell** | [Analog Layout Intern - Bachelor's Degree Summer 2027](https://openhardwarejobs.com/jobs/marvell-analog-layout-intern-bachelor-s-degree-summer-2027-b89e5a?utm_source=github&utm_medium=list&utm_campaign=internships) | Singapore | Dec 22 |
 | **Marvell** | [Digital IC Design Intern, BS - Summer 2027](https://openhardwarejobs.com/jobs/marvell-digital-ic-design-intern-bs-summer-2027-669507?utm_source=github&utm_medium=list&utm_campaign=internships) | Santa Clara, USA | Dec 18 |
 | **Analog Devices** | [Digital Design Engineering Intern](https://openhardwarejobs.com/jobs/analog-devices-digital-design-engineering-intern-6c15ba?utm_source=github&utm_medium=list&utm_campaign=internships) | Edinburgh, UK | Dec 15 |
